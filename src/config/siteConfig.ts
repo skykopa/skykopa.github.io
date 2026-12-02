@@ -54,12 +54,7 @@ export const siteConfig: SiteConfig = {
 	description: "k0pa 的个人博客，记录技术、生活与值得留下的片段。",
 
 	// 站点关键词
-	keywords: [
-		"k0pa",
-		"博客",
-		"技术博客",
-		"静态博客",
-	],
+	keywords: ["k0pa", "博客", "技术博客", "静态博客"],
 
 	// 主题色
 	themeColor: {

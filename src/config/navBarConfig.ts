@@ -21,11 +21,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		name: "文章",
 		url: "#",
 		icon: "material-symbols:article",
-		children: [
-			LinkPresets.Archive,
-			LinkPresets.Categories,
-			LinkPresets.Tags,
-		],
+		children: [LinkPresets.Archive, LinkPresets.Categories, LinkPresets.Tags],
 	});
 
 	// 我的
@@ -33,10 +29,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		name: "我的",
 		url: "#",
 		icon: "material-symbols:person",
-		children: [
-			LinkPresets.Projects,
-			LinkPresets.Gallery,
-		],
+		children: [LinkPresets.Projects, LinkPresets.Gallery],
 	});
 
 	// 社交
@@ -44,10 +37,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		name: "社交",
 		url: "#",
 		icon: "material-symbols:group",
-		children: [
-			LinkPresets.Friends,
-			LinkPresets.Guestbook,
-		],
+		children: [LinkPresets.Friends, LinkPresets.Guestbook],
 	});
 
 	// 关于
