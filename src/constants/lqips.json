@@ -34,5 +34,19 @@
   "public:assets/images/sponsor/wechat.png": "d5d5d5dad9d7dbd8cf",
   "public:assets/images/sponsor/alipay.png": "8ebbde91bedf93c0e0",
   "public:assets/images/ad/ad1.webp": "a1b8b68a8e918c8f93",
-  "src:content/projects/images/firefly.avif": "b5b0b3bcb6bbe0e0df"
+  "src:content/projects/images/firefly.avif": "b5b0b3bcb6bbe0e0df",
+  "src:content/posts/transposed-convolution/images/14.png": "d5d5e3ebecf3dfe1ea",
+  "src:content/posts/transposed-convolution/images/13.png": "9d9a9bd2d1d3ccd1cf",
+  "src:content/posts/transposed-convolution/images/12.png": "66aba768acac86bbbc",
+  "src:content/posts/transposed-convolution/images/11.png": "dbe9e8deebecf3eee1",
+  "src:content/posts/transposed-convolution/images/10.png": "dceaecdfebecf2efea",
+  "src:content/posts/transposed-convolution/images/09.png": "efefeff5f5f5f5f5f5",
+  "src:content/posts/transposed-convolution/images/08.png": "efe7e0f0f1eceff0eb",
+  "src:content/posts/transposed-convolution/images/07.png": "f3e5dbeeede7f0efeb",
+  "src:content/posts/transposed-convolution/images/06.png": "e9d1c1e7d0c1ebd9cd",
+  "src:content/posts/transposed-convolution/images/05.png": "ecf1e9f3f6f1f4f7f2",
+  "src:content/posts/transposed-convolution/images/04.png": "d6dcc2ebe7e5f0efed",
+  "src:content/posts/transposed-convolution/images/03.png": "cee0eacfe1ebdce5ed",
+  "src:content/posts/transposed-convolution/images/02.png": "d1e4e7d2e5e8f2f3f5",
+  "src:content/posts/transposed-convolution/images/01.png": "c8dce4ccdfe7dde6ec"
 }
