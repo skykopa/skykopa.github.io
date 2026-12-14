@@ -7,7 +7,7 @@ image: ""
 tags: ["视频压缩", "神经视频压缩", "论文笔记"]
 category: 视频压缩
 sourceLink: https://doi.org/10.20944/preprints202604.0035.v1
-draft: true
+draft: false
 ---
 
 > 原文：Ge Gao et al., *Advances in Neural Video Compression: A Review and Benchmarking*, Preprints.org, 2026. DOI: [10.20944/preprints202604.0035.v1](https://doi.org/10.20944/preprints202604.0035.v1)
