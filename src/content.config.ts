@@ -59,8 +59,15 @@ type ContentCollection<T> = CollectionConfig<
 	ReturnType<typeof glob>
 >;
 
+// Only the Playwright server needs the code group example as a post.
+const codeGroupTest =
+	import.meta.env.DEV && process.env.FIREFLY_CODE_GROUP_TEST === "1";
 const postsCollection: ContentCollection<PostData> = defineCollection({
-	loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/posts" }),
+	loader: glob(
+		codeGroupTest
+			? { pattern: "code-examples.md", base: "./docs/firefly" }
+			: { pattern: "**/*.{md,mdx}", base: "./src/content/posts" },
+	),
 	schema: z.object({
 		title: z.string(),
 		published: z.date(),

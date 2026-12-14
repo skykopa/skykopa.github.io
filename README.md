@@ -27,6 +27,8 @@
 
 
 ---
+[**本站的 Firefly 使用指南与写作示例**](./docs/firefly/README.md)
+
 📖 README：
 **[简体中文](README.md)** | **[繁體中文](docs/README.zh-TW.md)** | **[English](README.en.md)** | **[日本語](docs/README.ja.md)** | **[한국어](docs/README.ko.md)**
 

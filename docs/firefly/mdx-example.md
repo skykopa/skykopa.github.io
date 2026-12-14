@@ -1,20 +1,13 @@
----
-title: MDX 格式文章示例
-published: 1970-01-02
-description: 这是一个 MDX 格式的示例文章，展示了如何在 Markdown 中使用 JSX。
-tags: [MDX, Markdown, 文章示例]
-category: 文章示例
-image: api
-slug: mdx-example
-series: "Firefly 功能示例2"
-seriesOrder: 7
----
+# MDX 格式文章示例
 
+在 `.mdx` 文章的开头引入需要的组件。
+
+```mdx
 import { Badge, StepItem, Steps, TabGroup, Timeline, TimelineItem } from '@components/firefly-mdx';
+```
 
-:::tip
-[Firefly](https://github.com/CuteLeaf/Firefly) 支持 `MDX` 和 `Markdown` 两种类型的文章，你可以在文章中混合使用两种格式，如果没有特别复杂内容和需求，推荐使用 Markdown 格式就够了。
-:::
+> [!TIP]
+> [Firefly](https://github.com/CuteLeaf/Firefly) 支持 Markdown 和 MDX。需要嵌入组件时使用 MDX，普通文章使用 Markdown 即可。
 
 ## Markdown 和 MDX 的区别
 - Markdown (MD) 是一种轻量级标记语言，允许用户使用纯文本格式编写文档，然后将其转换为格式化的HTML。它因其简洁易用的语法而广受欢迎，特别适合编写文档和博客文章。
@@ -46,16 +39,6 @@ import { Badge, StepItem, Steps, TabGroup, Timeline, TimelineItem } from '@compo
   ```
 </TabGroup>
 ````
-<TabGroup labels={["test.js", "test.py"]} client:load>
-  ```js
-  console.log(1)
-  ```
-
-  ```py
-  print("hello world")
-  ```
-</TabGroup>
-
 ---
 
 ### 时间线：`Timeline` / `TimelineItem`
@@ -87,23 +70,6 @@ import { Badge, StepItem, Steps, TabGroup, Timeline, TimelineItem } from '@compo
 </Timeline>
 ```
 
-<Timeline>
-  <TimelineItem date="2026-08-16" title="新版本发布" icon="rocket">
-    发布了全新版本，带来以下更新：
-
-    - 新增时间线组件
-    - 改进暗色主题
-
-    正文里支持 **Markdown** 内容。
-  </TimelineItem>
-  <TimelineItem date="2025-11-02" title="站点上线" type="tip" icon="flag">
-    欢迎来到我的博客。
-  </TimelineItem>
-  <TimelineItem date="2025-06-15" title="项目立项" type="note">
-    开始规划 Firefly 主题。
-  </TimelineItem>
-</Timeline>
-
 ---
 
 ### 步骤条：`Steps` / `StepItem`
@@ -131,18 +97,6 @@ import { Badge, StepItem, Steps, TabGroup, Timeline, TimelineItem } from '@compo
 </Steps>
 ```
 
-<Steps>
-  <StepItem title="安装依赖">
-    运行 `pnpm install`。
-  </StepItem>
-  <StepItem title="启动开发服务器" type="tip" icon="rocket">
-    运行 `pnpm dev`，打开 `localhost:4321`。
-  </StepItem>
-  <StepItem title="编写文章">
-    在 `src/content/posts/` 新建 `.mdx` 文章。
-  </StepItem>
-</Steps>
-
 ---
 
 ### 徽章：`Badge`
@@ -156,8 +110,6 @@ import { Badge, StepItem, Steps, TabGroup, Timeline, TimelineItem } from '@compo
 ```mdx
 <Badge type="tip">提示</Badge> <Badge type="warning">注意</Badge>
 ```
-
-<Badge>新功能</Badge> <Badge type="tip">提示</Badge> <Badge type="note">笔记</Badge> <Badge type="important">重要</Badge> <Badge type="warning">注意</Badge> <Badge type="caution">危险</Badge>
 
 ---
 

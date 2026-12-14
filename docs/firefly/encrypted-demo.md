@@ -1,21 +1,13 @@
----
-title: Firefly 文章加密
-published: 1970-01-02
-description: 这是一篇密码保护的示例文章，用于演示文章加密功能。
-tags: [示例, 密码保护]
-category: 文章示例
+# Firefly 文章加密
+
+在文章的 Frontmatter 中加入两个字段。公开仓库中的源文件和密码都可以被直接读取，请仅用示例内容测试。
+
+```yaml
 password: "123456"
 passwordHint: "示例文章密码123456"
-slug: encrypted-demo
-series: "Firefly 功能示例"
-seriesOrder: 6
----
+```
 
-## 成功解锁了这篇文章！
-
-如果你能看到这段内容，说明密码输入正确，文章已成功解密。
-
-### 功能说明
+## 功能说明
 
 - **构建时加密**：文章内容在构建时使用 AES-256-GCM 算法加密，页面源码中不包含任何明文。
 - **客户端解密**：访客输入正确密码后，浏览器通过 Web Crypto API 在本地完成解密。

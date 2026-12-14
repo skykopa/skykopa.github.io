@@ -12,11 +12,10 @@ export default defineConfig({
 	retries: process.env.CI ? 1 : 0,
 	use: { baseURL, trace: "retain-on-failure", ...devices["Desktop Chrome"] },
 	webServer: {
-		command: `pnpm preview --host 127.0.0.1 --port ${port}`,
+		command: `pnpm dev --host 127.0.0.1 --port ${port}`,
 		url: baseURL,
 		reuseExistingServer: !process.env.CI,
 		timeout: 120000,
-		// Run Astro in this process when an agent environment is detected.
-		env: { ASTRO_PREVIEW_BACKGROUND: "1" },
+		env: { FIREFLY_CODE_GROUP_TEST: "1" },
 	},
 });

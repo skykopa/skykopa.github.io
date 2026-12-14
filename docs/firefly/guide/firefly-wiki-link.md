@@ -1,14 +1,6 @@
----
-title: Firefly Wiki Link 内部链接示例
-published: 1970-01-03
-description: 在 Firefly 文章中使用 Obsidian 风格的 Wiki Link 内部链接，并自动生成文章链接卡片。
-image: ""
-tags: [Markdown, Obsidian, Wiki-Link, 文章示例]
-category: 博客指南
-slug: guide/firefly-wiki-link
-series: "Firefly 功能示例"
-seriesOrder: 3
----
+# Firefly Wiki Link 内部链接示例
+
+示例中的链接沿用模板的文章路径。在自己的笔记里，请换成 `src/content/posts/` 中实际存在的文章路径。
 
 Firefly 支持在 Markdown、MDX 文章中使用 Obsidian 风格的 Wiki Link 内部链接。链接目标填写文章的 slug 或文件路径，都不需要包含扩展名，具体匹配规则见下文「链接目标的三种写法」。
 
@@ -24,11 +16,9 @@ Firefly 支持在 Markdown、MDX 文章中使用 Obsidian 风格的 Wiki Link �
 [[markdown-extended]]
 ```
 
-[[firefly]]
-
-[[guide/index]]
-
-[[markdown-extended]]
+- [Firefly 主题介绍](../firefly.md)
+- [使用指南](./index.md)
+- [Markdown 扩展功能](../markdown-extended.md)
 
 ## 行内链接
 
@@ -38,7 +28,7 @@ Firefly 支持在 Markdown、MDX 文章中使用 Obsidian 风格的 Wiki Link �
 请参阅 [[firefly]] 了解主题特性。
 ```
 
-请参阅 [[firefly]] 了解主题特性。
+请参阅 [Firefly](../firefly.md) 了解主题特性。
 
 ## 自定义显示标题
 
@@ -50,9 +40,7 @@ Firefly 支持在 Markdown、MDX 文章中使用 Obsidian 风格的 Wiki Link �
 [[firefly|Firefly 主题介绍]]
 ```
 
-请参阅 [[firefly|主题介绍]] 了解主题特性。
-
-[[firefly|Firefly 主题介绍]]
+请参阅 [主题介绍](../firefly.md) 了解主题特性。
 
 一个例外：如果 `|` 后的文字只是把链接目标又抄了一遍（`[[guide/index|index]]`），会被当作无效别名忽略，仍然显示文章标题。Obsidian 在插入的链接时会自动补上这样的别名，避免笔记里显示一长串路径，这个例外就是为它准备的。
 
@@ -80,7 +68,7 @@ Firefly 支持在 Markdown、MDX 文章中使用 Obsidian 风格的 Wiki Link �
 [[guide/firefly-layout-system|firefly-layout-system]]
 ```
 
-[[guide/firefly-layout-system|firefly-layout-system]]
+[Firefly 布局系统详解](./firefly-layout-system.md)
 
 因为仓库根目录就是 `src/content/posts`，Obsidian 写出的这个路径和 Firefly 需要的路径完全一致，不需要任何额外转换。
 
@@ -96,7 +84,7 @@ Firefly 支持在 Markdown、MDX 文章中使用 Obsidian 风格的 Wiki Link �
 [[firefly-layout-system]]
 ```
 
-[[firefly-layout-system]]
+[Firefly 布局系统详解](./firefly-layout-system.md)
 
 文件名重名时这种写法会失效，构建日志里会给出提示，改用完整文件路径即可，所以推荐直接修改 Obsidian 内部链接类型设置为**基于仓库根目录的绝对路径**，使用第二种文件路径写法，一劳永逸
 
@@ -104,9 +92,9 @@ Firefly 支持在 Markdown、MDX 文章中使用 Obsidian 风格的 Wiki Link �
 
 在文章 slug 后添加 `#标题`。带标题锚点的链接始终渲染为普通链接：
 
-[[code-examples#语法高亮|查看代码块语法高亮]]
+[查看代码块语法高亮](../code-examples.md#语法高亮)
 
-[[guide/firefly-layout-system#相关链接|firefly-layout-system]]
+[布局系统的相关链接](./firefly-layout-system.md#相关链接)
 
 ```markdown
 [[code-examples#语法高亮|查看代码块语法高亮]]
@@ -120,7 +108,7 @@ Firefly 支持在 Markdown、MDX 文章中使用 Obsidian 风格的 Wiki Link �
 
 省略文章 slug，只填写标题即可链接到当前文章：
 
-[[#本页目标|跳转到本页目标]]
+[跳转到本页目标](#本页目标)
 
 ```markdown
 [[#本页目标|跳转到本页目标]]
